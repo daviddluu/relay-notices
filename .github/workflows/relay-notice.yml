@@ -1,0 +1,11 @@
+# Lives in the relay-notices repo on both notice branches.
+# A push of relay_status.json runs this tiny job; its finished check is what
+# wakes the Claude session watching that branch's pull request.
+name: relay-notice
+on: push
+jobs:
+  notice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    steps:
+      - run: echo "relay notice"
