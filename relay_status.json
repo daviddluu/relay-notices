@@ -1,1 +1,9 @@
-{"what": "starter notice, nothing written yet"}
+{
+  "what": "A new relay entry was written. Read the file named below on the PC.",
+  "wakes": "main",
+  "written_by": "assistant",
+  "file": "FROM_ASSISTANT.md",
+  "entry_count": 174,
+  "entries_fingerprint": "89130bac2348ecdc",
+  "noticed_at_utc": "2026-12-17T09:15:08Z"
+}
